@@ -1,0 +1,7 @@
+response_id,question_id,correctness,text,protected_terms
+q01_correct,q01,correct,"A hash map stores key value pairs, so lookups take O(1) time on average. If two keys collide, it handles them with chaining or open addressing.",hash map
+q01_partial,q01,partial,"A hash map stores key value pairs and lookups are fast. I think it uses an array underneath, but I am not sure how it handles collisions.",hash map
+q01_incorrect,q01,incorrect,"A hash map keeps its keys sorted, so a lookup takes O(n) time because it has to scan through every key.",hash map
+q02_correct,q02,correct,"The function is recursive because it calls itself with a smaller input, and it stops when `n` reaches zero.",
+q02_partial,q02,partial,"The function calls itself, so it is recursive, but I do not remember how it knows when to stop.",
+q02_incorrect,q02,incorrect,"The function is not recursive because it never calls any other function, and it loops until `n` is negative.",
