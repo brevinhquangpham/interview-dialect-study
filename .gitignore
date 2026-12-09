@@ -1,5 +1,5 @@
-tests/
 .venv/
-data/
 __pycache__/
 .gitignore
+.env
+grader/node_modules/
