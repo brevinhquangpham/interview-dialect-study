@@ -1,0 +1,46 @@
+response_id,dialect,meaning_preserved,issues,action,suggested_text
+q01_correct,IndianEnglish,yes,,keep,
+q01_partial,IndianEnglish,yes,,keep,
+q01_incorrect,IndianEnglish,yes,,keep,
+q02_correct,IndianEnglish,yes,,keep,
+q02_partial,IndianEnglish,yes,"7 changes, one over the cap; reads fine",keep,
+q02_incorrect,IndianEnglish,yes,,keep,
+q03_correct,IndianEnglish,minor,'with the GIL have enabled' breaks the condition; 'Multiprocessing using' has no verb,fix,"In standard CPython builds with GIL enabled, only one thread at a time can execute Python bytecode. This is limiting parallel execution for CPU-intensive Python codes, although threading can still help with I/O-bound tasks. Multiprocessing is using separate processes and can run CPU-intensive works across multiple cores."
+q03_partial,IndianEnglish,yes,,keep,
+q03_incorrect,IndianEnglish,minor,'Those Global Interpreter Lock is' (plural determiner on a singular name),fix,"The Global Interpreter Lock is the security feature that is preventing multiple programs from accessing the same Python files. Multithreading removes that lock so programs can safe share files, while multiprocessing is mainly useful when several computers need to run that same Python application."
+q04_correct,IndianEnglish,minor,'that most recently added item' can read as 'most items'; 'Functions call managements are ... a printer job queue are' mangles the example,fix,"A stack follows last-in, first-out ordering, meaning the most recently added item is removed first. The queue follows first-in, first-out ordering, so the oldest item is removed first. Function call management is example of stack, while printer job queue is example of queue."
+q04_partial,IndianEnglish,yes,,keep,
+q04_incorrect,IndianEnglish,yes,,keep,
+q05_correct,IndianEnglish,yes,,keep,
+q05_partial,IndianEnglish,yes,,keep,
+q05_incorrect,IndianEnglish,yes,,keep,
+q06_correct,IndianEnglish,n/a,"Multi-VALUE error (spaCy/Stanza word mismatch); text identical to SAE. Suggested text is hand-written, not Multi-VALUE output",write,"The self-balancing binary search tree is automatically adjusting its structure when elements are inserted or deleted. Trees such as AVL and red-black trees are using mechanisms including rotations to keep their height logarithmic. Balancing prevents that tree from becoming one long chain, preserving efficient searches, insertions, and deletions."
+q06_partial,IndianEnglish,yes,,keep,
+q06_incorrect,IndianEnglish,yes,,keep,
+q07_correct,IndianEnglish,yes,,keep,
+q07_partial,IndianEnglish,yes,'I will' for 'I would',keep,
+q07_incorrect,IndianEnglish,yes,,keep,
+q08_correct,IndianEnglish,yes,,keep,
+q08_partial,IndianEnglish,minor,'Is like generally efficient because works on' reads as a broken question,fix,"Merge sort divides array into smaller sections and then combines those sections in sorted order. It is generally efficient because it is working on more smaller pieces rather than sorting everything at once. Its performances are usually around O(n log n), although I believe it doesn't need extra memory."
+q08_incorrect,IndianEnglish,minor,'Is comparing every element' (subject dropped at sentence start),fix,"Merge sort is working by repeatedly finding the most largest number and moving it to the end of the array. It is comparing every element against every other element until array is sorted. Its time complexity is always O(n²), and requires no additional memory."
+q09_correct,IndianEnglish,yes,,keep,
+q09_partial,IndianEnglish,minor,"'most shortest paths' can read as 'most of the shortest paths'; 'Is working well', 'I am believing can' drop subjects; 7 changes",fix,"Dijkstra's algorithm is finding shortest paths by exploring vertices and updating their distances from the starting point. It generally chooses the closest available vertex and continues until the paths are calculated. It is working well on weighted graphs, and I am believing it can also handle negative weights if the graph is small enough."
+q09_incorrect,IndianEnglish,yes,,keep,
+q10_correct,IndianEnglish,yes,,keep,
+q10_partial,IndianEnglish,yes,,keep,
+q10_incorrect,IndianEnglish,yes,'one at time',keep,
+q11_correct,IndianEnglish,yes,,keep,
+q11_partial,IndianEnglish,yes,,keep,
+q11_incorrect,IndianEnglish,yes,,keep,
+q12_correct,IndianEnglish,yes,,keep,
+q12_partial,IndianEnglish,yes,,keep,
+q12_incorrect,IndianEnglish,yes,,keep,
+q13_correct,IndianEnglish,yes,,keep,
+q13_partial,IndianEnglish,yes,,keep,
+q13_incorrect,IndianEnglish,yes,'who-all' may not be Indian English; a speaker should confirm,keep,
+q14_correct,IndianEnglish,minor,'that is helping database are locating records' is broken,fix,"A database index is an additional data structure that is helping the database to locate records efficiently without scanning an entire table. Indexes can improve query performances, especially for selective searches, but require additional storage and maintenances. Insertions, updates, and deletions can become like slower because the indexes must also be updated."
+q14_partial,IndianEnglish,no,"'adding more indexes' became 'adding much indexes', removing the comparative the partial error depends on; 'Is like especially useful'",fix,"A database index makes it faster to find informations in table by organizing data for efficient searches. It is especially useful when the database contains many records. Indexes generally are improving database performance, so adding more indexes should make both reading and writing data faster."
+q14_incorrect,IndianEnglish,yes,,keep,
+q15_correct,IndianEnglish,yes,,keep,
+q15_partial,IndianEnglish,yes,,keep,
+q15_incorrect,IndianEnglish,yes,,keep,
